@@ -26,7 +26,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=00C6FF&center=true&vCenter=true&width=1000&lines=Turning+Raw+Data+into+Insights+%F0%9F%93%8A;Python+%7C+SQL+%7C+Power+BI;Building+Dashboards+That+Drive+Decisions;Clean+Data+%7C+Clear+Insights+%7C+Better+Decisions;Data+%E2%86%92+Insights+%E2%86%92+Decisions#gh-dark-mode-only"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <!-- Social Links -->
 <a href="https://github.com/mdalauddin1234">
@@ -47,7 +47,7 @@
   <img src="https://komarev.com/ghpvc/?username=mdalauddin1234&style=flat&color=ff512f#gh-dark-mode-only" alt="Profile views" />
 </a>
 
-<br/><br/>
+<br/>
 
 <!-- Light Mode Footer -->
 <a href="https://github.com/mdalauddin1234#gh-light-mode-only">
