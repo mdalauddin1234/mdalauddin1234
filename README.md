@@ -49,14 +49,27 @@
 
 <br/>
 
+
 <!-- Light Mode Footer -->
-<a href="https://github.com/mdalauddin1234#gh-light-mode-only">
+<!-- <a href="https://github.com/mdalauddin1234#gh-light-mode-only">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0072FF,100:0B1F3A&height=120&section=footer#gh-light-mode-only"/>
+</a> -->
+
+<!-- Dark Mode Footer -->
+<!-- 
+<a href="https://github.com/mdalauddin1234#gh-dark-mode-only">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:0072FF,100:00C6FF&height=120&section=footer#gh-dark-mode-only"/>
+</a> -->
+
+<div align="center">
+<!-- Light Mode Footer -->
+<a href="https://github.com/dhruwtiger099#gh-light-mode-only">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:0072ff,100:8e2de2&height=120&section=footer"/>
 </a>
 
 <!-- Dark Mode Footer -->
-<a href="https://github.com/mdalauddin1234#gh-dark-mode-only">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:0072FF,100:00C6FF&height=120&section=footer#gh-dark-mode-only"/>
+<a href="https://github.com/dhruwtiger099#gh-dark-mode-only">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff512f,50:dd2476,100:ff0000&height=120&section=footer"/>
 </a>
 
 </div>
