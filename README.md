@@ -87,8 +87,8 @@
 <img
   align="right"
   width="370"
-  src="https://raw.githubusercontent.com/mdalauddin1234/mdalauddin1234/output/Assets/Neon-mdalauddin1234-Developer.png"
-  alt="Neon-mdalauddin1234-Developer.png"
+  src="https://raw.githubusercontent.com/mdalauddin1234/mdalauddin1234/output/Assets/Neon-mdalauddin1234.png"
+  alt="Neon-mdalauddin1234.png"
 />
 
 ✨ **𝑆𝑡𝑟𝑜𝑛𝑔 𝑓𝑜𝑐𝑢𝑠 𝑜𝑛:**
